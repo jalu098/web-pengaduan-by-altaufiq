@@ -1,0 +1,108 @@
+.glass-box, .chart-box {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 25px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.form-control {
+    padding: 10px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+    background: #f8fafc;
+    color: #1e293b;
+}
+.form-control:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+}
+.btn, .btn-nav, .btn-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, filter 0.2s ease; 
+}
+
+.btn:hover, .btn-nav:hover, .btn-action:hover {
+    filter: brightness(0.9);
+}
+
+.btn:active, .btn-nav:active, .btn-action:active {
+    filter: brightness(0.8);
+}
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 15px 18px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #f8fafc;
+    font-weight: 700;
+    color: #64748b;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tbody tr:hover { 
+    background-color: #f1f5f9; 
+}
+.pagination { 
+    display: flex; 
+    gap: 8px; 
+    justify-content: center; 
+    margin-top: 25px; 
+}
+
+.page-link { 
+    padding: 8px 15px; 
+    background: #ffffff; 
+    border: 1px solid #cbd5e1; 
+    border-radius: 6px; 
+    text-decoration: none; 
+    color: #1e293b; 
+    font-weight: 600; 
+    font-size: 0.9rem; 
+    transition: background-color 0.2s ease;
+}
+
+.page-link.active { 
+    background: #2563eb !important; 
+    color: white !important; 
+    border-color: #2563eb !important; 
+}
+
+.page-link:hover:not(.active) { 
+    background: #f1f5f9; 
+}
+
+.detail-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.info-teks, .info-foto {
+    flex: 1;
+}
